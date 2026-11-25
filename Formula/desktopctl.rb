@@ -5,21 +5,21 @@
 class Desktopctl < Formula
   desc "Manage persistent AI coding desktops on AWS"
   homepage "https://github.com/orchael/desktopctl"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/orchael/desktopctl/releases/download/v0.9.0/desktopctl_0.9.0_darwin_amd64.tar.gz"
-      sha256 "100105a64c3f8fa831680ee6baeb47878fb96537b799478aba2d89d4b283e127"
+      url "https://github.com/orchael/desktopctl/releases/download/v0.10.0/desktopctl_0.10.0_darwin_amd64.tar.gz"
+      sha256 "3c8dac2dda2a12d7dee55d384bfe66f7e897f9efe1a1348b07602292987a0a44"
 
       define_method(:install) do
         bin.install "desktopctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/orchael/desktopctl/releases/download/v0.9.0/desktopctl_0.9.0_darwin_arm64.tar.gz"
-      sha256 "cbe805a28b589a6edd58ad0437a5771eacfb67864aa120a5411a32bc4b5169d4"
+      url "https://github.com/orchael/desktopctl/releases/download/v0.10.0/desktopctl_0.10.0_darwin_arm64.tar.gz"
+      sha256 "ff51d0d9fe3674fd614d77f82d702828e2d102e7812c9e90fc8537532e417192"
 
       define_method(:install) do
         bin.install "desktopctl"
@@ -29,15 +29,15 @@ class Desktopctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/orchael/desktopctl/releases/download/v0.9.0/desktopctl_0.9.0_linux_amd64.tar.gz"
-      sha256 "e15a366daf509ba1e0e3202fd3801708eb4d999cd84f347b979b16ac8458ed66"
+      url "https://github.com/orchael/desktopctl/releases/download/v0.10.0/desktopctl_0.10.0_linux_amd64.tar.gz"
+      sha256 "fb1ee343cded8004733f6843edf941d82eca5974e3f45b035896afcb2c5b66dd"
       define_method(:install) do
         bin.install "desktopctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/orchael/desktopctl/releases/download/v0.9.0/desktopctl_0.9.0_linux_arm64.tar.gz"
-      sha256 "4e78dd8414525f1064bbffa86e7fa9091b4d03888b16ad39b7f40c581ee45963"
+      url "https://github.com/orchael/desktopctl/releases/download/v0.10.0/desktopctl_0.10.0_linux_arm64.tar.gz"
+      sha256 "737588ce89462803008f790da6fe8e773f2116efdf456a9d5ce9ab30e29a89e1"
       define_method(:install) do
         bin.install "desktopctl"
       end
